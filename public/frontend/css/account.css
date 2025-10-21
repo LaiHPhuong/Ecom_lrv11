@@ -1,0 +1,377 @@
+.account_wrapper{
+	padding: 50px 0;
+}
+
+.profile_wrapper{
+	padding: 50px 0;
+	background: #f3f3f9;
+}
+.profile_wrapper .cardProfile{
+	margin-bottom: 25px;
+	background: #fff;
+	border: 0;
+	border-radius: 5px;
+	box-shadow: 0 1px 2px #38414a26;
+}
+.cardProfile .cardProfile_body{
+	padding: 20px;
+}
+.cardProfile .cardProfile_header{
+	padding: 5px 5px;
+	border-bottom: 1px solid #e9ebec;
+}
+.cardProfile_header ul li a{
+	color: #405189;
+}
+.cardProfile_header ul li a i{
+	margin-right: 5px;
+}
+
+.profile_avt{
+	position: relative;
+	margin: auto;
+	margin-bottom: 10px;
+	width: max-content;
+	text-align: center;
+}
+.profile_avt img{
+	width: 120px;
+	height: 120px;
+	background: #fff;
+	border-radius: 50%;
+	border: 1px solid #dee2e6;
+	padding: 3px;
+    object-fit: cover;
+}
+.profile_avt .editAvatar{
+	position: absolute;
+	bottom: 10px;
+	right: 0;
+	cursor: pointer;
+	width: 32px;
+	height: 32px;
+	line-height: 32px;
+	border-radius: 50%;
+	background: #f3f6f9;
+}
+.profile_name{
+	font-size: 16px;
+	font-weight: 500;
+	text-align: center;
+}
+.logout_customer{
+    margin-top: 10px;
+    text-align: center;
+}
+.logout_customer a{
+    font-size: 14px;
+    font-weight: 500;
+}
+.title_cardProfile{
+	margin-bottom: 15px;
+    font-weight: 600;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+.groupProfile{
+	margin-bottom: 10px;
+}
+.groupProfile label{
+	margin-bottom: 5px;
+	font-weight: 500;
+}
+
+.tab-content label{
+	margin-bottom: 5px;
+	font-weight: 500;
+}
+.tab-content form{
+	margin: 0;
+}
+.tab-content .form-group input, .tab-content .form-group select{
+	padding: 5px 10px;
+	font-size: 14px;
+	font-weight: 500;
+}
+.tab-content .form-group input::placeholder, .tab-content .form-group select::placeholder{
+	color: #353535;
+	font-size: 14px;
+	font-weight: 500;
+}
+.select2-container--default .select2-selection--single{
+    border: 1px solid #e5e6e7;
+    border-radius: 5px;
+    height:33px;
+}
+.select2-container--default .select2-selection--single .select2-selection__rendered{
+    line-height:33px;
+    font-size: 0.9em;
+}
+
+.historyLogin{
+    margin: 30px 0;
+}
+.historyLogin h5{
+    margin: 0;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    font-size: 1.2em;
+    border-bottom: 1px solid #e9ebec;
+}
+ul.list_history{
+
+}
+ul.list_history li{
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+ul.list_history li .device{
+    width: 3rem;
+    height: 3rem;
+    flex-shrink: 0;
+}
+ul.list_history li .device div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    background-color: #f3f6f9;
+    color: #405189;
+    font-size: 1.2em;
+    font-weight: 500;
+}
+ul.list_history li .info{
+    margin-left: 15px;
+    flex-grow: 1;
+}
+ul.list_history li .info h6{
+    margin: 0;
+    margin-bottom: 5px;
+    font-size: 1.1em;
+    color: #495057;
+}
+ul.list_history li .info span{
+    font-size: 0.9em;
+    color: #878a99;
+}
+ul.list_history li .login_at{
+    color: #495057;
+}
+
+.widthOrder_{
+	width: 100%;
+}
+.widthOrder_ tr.odd{
+	
+}
+.widthOrder_ tr.even td{
+	background-color: #f2f2f2;
+}
+.widthOrder_ th, .widthOrder_ td {
+    white-space: nowrap; /* Ngăn nội dung bị xún dòng */
+}
+
+.opacity_popupDetailOrder{
+    background-color: #00000080;
+    bottom: 0;
+    cursor: pointer;
+    display: none;
+    height: 100vh;
+    left: 0;
+    position: fixed;
+    right: 0;
+    top: 0;
+    width: 100%;
+    z-index: 999;
+    transition: all 300ms ease-in-out;
+}
+.popupDetailOrder {
+    margin: 0;
+    overflow: hidden;
+    overflow-y: auto;
+    clear: both;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: 60%;
+    margin-top: 0px;
+    transform: translate(-50%, -50%);
+    transition: all 300ms ease-in-out;
+    background: #fff;
+    z-index: 10000;
+    border-radius: 5px;
+    border-radius: 18px;
+
+    opacity: 0;
+    visibility: hidden;
+}
+
+.product_order{
+    padding: 40px 35px;
+    font-size: 14px;
+}
+.product_order a{
+    color: #1d80d3;
+}
+.product_order .table{
+    text-align: left;
+}
+.product_order .table > thead > tr > th{
+    font-weight: 500;
+}
+.product_order .table > thead > tr > th,
+.product_order .table > tbody > tr > td,
+.product_order .table > tbody > tr, 
+.product_order .table > tfoot > tr > td,
+.product_order .table > tfoot > tr{
+    border: none;
+    text-align: left;
+}
+.product_order .text-right{
+    text-align: right !important;
+}
+.close_popupDetailOrder{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    cursor: pointer;
+}
+
+.forgotPassword_container{
+    margin: 0;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    padding:50px;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.forgotPassword_container form {
+    margin:0;
+}
+.forgotPassword_container form button {
+    background: #0984e3;
+    border: none;
+    transition: background 0.3s ease;
+}
+.forgotPassword_container form button:hover {
+    background: #0652DD;
+}
+@media(min-width: 768px) and (max-width: 991px){
+
+}
+@media only screen and (max-width: 991px){
+
+}
+@media only screen and (max-width: 767px){
+	
+}
+
+/* Form đăng nhập */
+.login-card {
+    margin: auto;
+    width: 100%;
+    max-width: 450px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    padding: 30px;
+}
+
+.login-card h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #2d3436;
+}
+
+.login-card input:not([type="checkbox"]):not([type="radio"]):not([type="file"]) {
+    height: 35px;
+    font-size: 0.9em;
+}
+
+.login-card .form-control:focus {
+    border-color: #0984e3;
+    box-shadow: 0 0 0 0.2rem rgba(9, 132, 227, 0.25);
+}
+
+.login-card .btn-custom {
+    display: block;
+    margin: 10px auto;
+    width: 100%;
+    height: 50px;
+    font-size: 1em;
+    font-weight: 600;
+    color: #fff;
+    text-align: center;
+    text-transform: uppercase;
+    border: 0;
+    border-radius: 4px;
+    background: linear-gradient(180deg, #f79429, #f7712e);
+    cursor: pointer;
+    overflow: hidden;
+
+    transition: background 0.3s ease;
+}
+
+.login-card .btn-custom:hover {
+    background: #0652DD;
+}
+
+/* Form đăng ký */
+
+.register-card {
+    margin: auto;
+    width: 100%;
+    max-width: 480px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    padding: 30px;
+}
+
+.register-card h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #2d3436;
+}
+
+.register-card input:not([type="checkbox"]):not([type="radio"]):not([type="file"]) {
+    height: 35px;
+    font-size: 0.9em;
+}
+
+.register-card .form-control:focus {
+    border-color: #f368e0;
+    box-shadow: 0 0 0 0.2rem rgba(243, 104, 224, 0.25);
+}
+
+.register-card .btn-custom {
+    display: block;
+    margin: 10px auto;
+    width: 100%;
+    height: 50px;
+    font-size: 1em;
+    font-weight: 600;
+    color: #fff;
+    text-align: center;
+    text-transform: uppercase;
+    border: 0;
+    border-radius: 4px;
+    background: linear-gradient(180deg, #f79429, #f7712e);
+    cursor: pointer;
+    overflow: hidden;
+
+    transition: background 0.3s ease;
+}
+
+.register-card .btn-custom:hover {
+    background: #f368e0;
+}

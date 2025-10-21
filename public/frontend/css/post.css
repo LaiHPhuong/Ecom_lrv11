@@ -1,0 +1,175 @@
+.pagePost {
+    padding: 50px 0;
+    background: #f1f5f9;
+}
+.detailPost {
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px #11182717; 
+}
+.detailPost h1 {
+    position: relative;
+    width: 100%;
+    line-height: 1;
+    padding: 0 0 15px;
+    margin: 0 0 20px;
+    border-bottom: 2px solid #ebebeb;
+
+    color: #3c4858;
+    font-size: 35px;
+    font-weight: 700;
+}
+.detailPost h1:after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 60px;
+    height: 3px;
+    background-color: #2f55d4;
+    margin: 0 0 -2.5px;
+}
+.detailPost .meta_detailPost {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.detailPost .meta_detailPost span {
+    display: flex;
+    align-items: center;
+    margin-right: 10px;
+    font-size: 13px;
+    color: #777;
+}
+.detailPost .meta_detailPost span.cat {
+    display: flex;
+    align-items: center;
+}
+.detailPost .meta_detailPost span.cat img{
+    margin-right: 5px;
+    width: 18px;
+}
+.detailPost .meta_detailPost span.cat a{
+    position: relative;
+    display: block;
+    font-size: 13px;
+    color: #777;
+    margin-right: 7px;
+    padding-right: 7px;
+}
+.detailPost .meta_detailPost span.cat a::before {
+    content: "|";
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1px;
+}
+.detailPost .meta_detailPost span.cat a:last-child{
+    margin-right: 0px;
+    padding-right: 0px;
+}
+.detailPost .meta_detailPost span.cat a:last-child::before{
+    content: "";
+}
+
+.detailPost .meta_detailPost span img {
+    margin-right: 5px;
+    width: 18px;
+}
+.content_detailPost {
+}
+.content_detailPost p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 25px;
+    margin-bottom: 20px;
+}
+.content_detailPost img {
+    display: block;
+    height: auto;
+    margin: 0 auto 20px;
+    max-width: 90%;
+}
+.content_detailPost ol,
+.content_detailPost ul {
+    margin-bottom: 10px;
+    padding-left: 30px;
+}
+.content_detailPost ol li,
+.content_detailPost ul li {
+    font-size: 16px;
+    line-height: 24px;
+    margin-bottom: 15px;
+}
+.content_detailPost ol li:before,
+.content_detailPost ul li:before {
+    background: #ff3d3d;
+    border-radius: 50%;
+    content: "";
+    display: inline-block;
+    height: 7px;
+    margin-right: 6px;
+    position: relative;
+    top: -2px;
+    width: 7px;
+}
+.end_detailPost {
+    text-align: center;
+}
+
+.shareDetail {
+    position: sticky;
+    top: 90px;
+
+    text-align: center;
+
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px #11182717;
+}
+.n_shareDetail {
+
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+.shareDetail ul {
+    display: flex;
+    flex-direction: column;
+    grid-gap: 10px;
+}
+
+.relatedDetailPost {
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px #11182717;
+}
+.relatedDetailPost h3.th_relatedDetailPost {
+    position: relative;
+    width: 100%;
+    line-height: 1;
+    padding: 0 0 15px;
+    margin: 0 0 20px;
+    border-bottom: 2px solid #ebebeb;
+}
+.relatedDetailPost h3.th_relatedDetailPost:after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 60px;
+    height: 3px;
+    background-color: #2f55d4;
+    margin: 0 0 -2.5px;
+}
+.relatedDetailPost .gridRelatedPost {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: space-between;
+    grid-gap: 15px;
+}

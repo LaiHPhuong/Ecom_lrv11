@@ -1,0 +1,361 @@
+.filterWraper {
+	margin-bottom: 30px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px #11182717;
+}
+.headfilterWraper{
+	position: relative;
+    width: 100%;
+    line-height: 1;
+    padding: 0 0 15px;
+    margin: 0 0 20px;
+    border-bottom: 2px solid #ebebeb;
+
+	font-size: 2em;
+	font-weight: 500;
+    line-height: 1.2;
+}
+.headfilterWraper:after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 60px;
+    height: 3px;
+    background-color: #2f55d4;
+    margin: 0 0 -2.5px;
+}
+.filter_box{
+	display: flex;
+	align-items: center;
+	grid-gap: 15px;
+	margin-bottom: 15px;
+}
+.filter_item{
+	position: relative;
+	display: inline-block;
+}
+.filter_item__title{
+	position: relative;
+	display: inline-block;
+	border: 1px solid #e0e0e0;
+	border-radius: 100px;
+	cursor: pointer;
+	padding: 7px 15px;
+	z-index: 4;
+	font-size: 14px;
+}
+.filter_item__title.show{
+	border: 1px solid #fb6e2e;
+}
+.filter_item__title span{
+	position: relative;
+	padding-right: 15px;
+	display: flex;
+	align-items: center;
+}
+.filter_item__title span img{
+	margin-right: 5px;
+}
+.filter_item__title span::before {
+	content: '';
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+	width: 0;
+	height: 0;
+	border-left: 4px solid transparent;
+	border-right: 4px solid transparent;
+	border-top: 4px solid #333;
+}
+.filter_item__title .arrow_filter{
+	position: absolute;
+	top: 30px;
+	left: 25px;
+	width: 25px;
+	height: 15px;
+	overflow: hidden;
+	display: none;
+}
+.filter_item__title .arrow_filter::before {
+	content: "";
+	position: absolute;
+	width: 25px;
+	height: 25px;
+	background: #fff;
+	transform: rotate(45deg);
+	top: 10px;
+	left: 0;
+	box-shadow: -2px -2px 5px -4px;
+}
+.filter_item__title.show .arrow_filter{
+	display: block;
+}
+.filter_item__scroll{
+	min-height: 90px;
+	max-height: 50vh;
+	overflow: auto;
+	overflow-x: hidden;
+}
+.filter_item__show{
+	position: absolute;
+	top: 45px;
+	left: 0;
+	z-index: 3;
+	width: 570px;
+	background: #fff;
+	border-radius: 8px;
+	box-shadow: 0px 1px 12px #00000059;
+	overflow: hidden;
+	display: none;
+}
+.filter_item__show.display_open{
+	display: block;
+}
+.filter_item__list{
+	padding: 15px;
+	display: flex;
+	flex-wrap: wrap;
+	grid-gap: 10px;
+}
+.filter_item__list button{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 8px 10px;
+	font-size: 14px;
+	line-height: 17px;
+	background-color: #fff;
+	border: 1px solid #e0e0e0;
+	border-radius: 4px;
+	cursor: pointer;
+}
+.filter_item__list button.active {
+	border: 1px solid #fb6e2e;
+	color: #fb6e2e;
+}
+.filter_item__list button:hover {
+	border: 1px solid #fb6e2e;
+	color: #fb6e2e;
+}
+
+.filter_item__list button.btnFilter_img img{
+	margin-right: 5px;
+	border-radius: 50%;
+	width: 25px;
+	height: 25px;
+}
+
+.filter_item__action{
+	background-color: #fff;
+	box-shadow: 0 -4px 8px #0000000d;
+	padding: 10px 10px;
+	text-align: center;
+	display: none;
+}
+.filter_item__action button{
+	margin: 0 5px;
+	padding: 10px 0;
+	position: relative;
+	display: inline-block;
+	width: 150px;
+	font-size: 14px;
+	
+	text-align: center;
+	border-radius: 20px;
+}
+.filter_item__action button.btn_closeFilter{
+	border: 1px solid #dadada;
+	background: #fff;
+}
+.filter_item__action button.btn_readFilter{
+	border: 0;
+	background-color: #2f80ed;
+	color: #fff;
+}
+
+.filter_item .filter_item__count{
+	position: absolute;
+	top: -5px;
+	right: -5px;
+	width: 18px;
+	height: 18px;
+	text-align: center;
+	font-size: 12px;
+	line-height: 18px;
+	border-radius: 50%;
+	background: #fb6e2e;
+	color: #fff;
+	z-index: 6;
+
+	display: none;
+}
+.filter_item.count .filter_item__count{
+	display: block;
+}
+.filter_item.count .filter_item__title{
+	border: 1px solid #fb6e2e;
+}
+
+.popular_price{
+	margin-bottom: 15px;
+	display: flex;
+	align-items: center;
+}
+.popular_price__title{
+	margin-right: 15px;
+}
+.popular_price ul{
+	display: inline-block;
+}
+.popular_price ul li{
+	display: inline-block;
+}
+.popular_price a {
+	display: inline-block;
+    padding: 5px 15px;
+    margin-right: 10px;
+    font-size: 15px;
+    
+    border-radius: 10px;
+	
+	color: #fb6e2e;
+	border: 1px solid #fb6e2e;
+	background: #fff;
+
+    cursor: pointer;
+    transition: all ease 0.5s;
+}
+.popular_price a.active{
+	color: #ffffff;
+	border: 1px solid #ffffff;
+    background: #fb6e2e;
+}
+.popular_price a:hover{
+	color: #ffffff;
+	border: 1px solid #ffffff;
+    background: #fb6e2e;
+}
+
+.sort_box{
+	margin-bottom: 15px;
+	display: flex;
+	align-items: center;
+}
+.sort_box__title{
+	margin-right: 15px;
+	display: none;
+}
+.sort_box ul{
+	display: inline-block;
+}
+.sort_box ul li{
+	display: inline-block;
+}
+.sort_box ul li button {
+	display: flex;
+	align-items: center;
+	grid-gap: 5px;
+	padding: 5px 12px;
+	margin-right: 10px;
+	font-size: 15px;
+	border: 1px solid transparent;
+	border-radius: 5px;
+	background: #f8f8f8;
+	cursor: pointer;
+	transition: all ease 0.5s;
+}
+.sort_box ul li button.active,
+.sort_box ul li button:hover{
+	color: #fb6e2e;
+	border: 1px solid #fb6e2e;
+}
+.sort_box ul li button.active img,
+.sort_box ul li button:hover img{
+	filter: invert(69%) sepia(82%) saturate(4472%) hue-rotate(341deg) brightness(100%) contrast(98%);
+}
+
+.choosedfilter{
+	margin-bottom: 10px;
+	display: flex;
+	align-items: center;
+}
+.choosedfilter__title{
+	max-width: 80px;
+    flex: 0 0 100%;
+}
+.choosedfilter ul{
+	display: inline-block;
+}
+.choosedfilter ul li{
+	display: inline-block;
+}
+.choosedfilter a {
+	position: relative;
+	display: inline-block;
+	padding: 5px 20px 5px 10px;
+	margin-right: 10px;
+	margin-bottom: 5px;
+
+	font-size: 13px;
+	
+
+	border: 1px solid #8888;
+	border-radius: 5px;
+	background: #dfdfdf;
+	cursor: pointer;
+	transition: all ease 1s;
+}
+.choosedfilter a:after {
+	content: 'X';
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	right: 2px;
+	width: 12px;
+	height: 12px;
+	z-index: 1;
+	font-size: 10px;
+	text-align: center;
+}
+.choosedfilter a.resetFilter{
+	max-width: 120px;
+    flex: 0 0 100%;
+	margin-bottom: 0;
+	margin-right: 0;
+	height: max-content;
+	background: #fb6e2e;
+	border: 1px solid #fb6e2e;
+	color: #fff;
+}
+.choosedfilter a.resetFilter:after{
+	color: #fff;
+}
+
+#loading_box{
+	position: fixed;
+	width: 100%;
+	height: 100%;
+	background: #ffffffbf;
+	top: 0;
+	left: 0;
+	bottom: 0;
+	right: 0;
+	z-index: 100000;
+	opacity: 0;
+	visibility: hidden;
+}
+#loading_box img {
+	display: block;
+	position: relative;
+	left: 0;
+	right: 0;
+	margin: 0 auto;
+	width: 80px;
+	height: 80px;
+	top: 50%;
+	transform: translateY(-50%);
+}

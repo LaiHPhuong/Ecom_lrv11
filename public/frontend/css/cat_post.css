@@ -1,0 +1,220 @@
+.pageCatPost {
+    padding: 50px 0;
+    background: #f1f5f9;
+}
+
+.head_pageCatPost {
+    
+}
+.head_pageCatPost h1 {
+    position: relative;
+    width: 100%;
+    line-height: 1;
+    padding: 0 0 15px;
+    margin: 0 0 20px;
+    border-bottom: 2px solid #ebebeb;
+}
+.head_pageCatPost h1:after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 60px;
+    height: 3px;
+    background-color: #2f55d4;
+    margin: 0 0 -2.5px;
+}
+.pageListPost {
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px #11182717;
+}
+.gridListPost {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: space-between;
+    grid-gap: 20px;
+}
+.listItemPost {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 6px 8px 0 #11182714, 0 0 0 1px #1118270a;
+}
+.listItemPost .img_listItemPost {
+    width: 100%;
+}
+.listItemPost .img_listItemPost a {
+    display: block;
+    aspect-ratio: 5 / 3;
+}
+.listItemPost .img_listItemPost a img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.listItemPost .info_listItemPost {
+    padding: 15px;
+}
+.listItemPost .info_listItemPost h4 {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 10px;
+
+    text-overflow: ellipsis;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    display: -webkit-box;
+    overflow: hidden;
+}
+.listItemPost .info_listItemPost h4 a {
+    color: #2f55d4;
+}
+.listItemPost .info_listItemPost .cat_listItemPost {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.listItemPost .info_listItemPost .cat_listItemPost img{
+    margin-right: 5px;
+    width: 18px;
+}
+.listItemPost .info_listItemPost .cat_listItemPost a{
+    position: relative;
+    display: block;
+    font-size: 13px;
+    color: #777;
+    margin-right: 7px;
+    padding-right: 7px;
+}
+.listItemPost .info_listItemPost .cat_listItemPost a::before {
+    content: "|";
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1px;
+}
+.listItemPost .info_listItemPost .cat_listItemPost a:last-child{
+    margin-right: 0;
+    padding-right: 0;
+}
+.listItemPost .info_listItemPost .cat_listItemPost a:last-child::before{
+    content: "";
+}
+
+.listItemPost .info_listItemPost .descr_listItemPost {
+    font-size: 15px;
+    color: #3c4858;
+    margin-bottom: 10px;
+}
+.listItemPost .meta_listItemPost {
+    display: flex;
+    gap: 10px;
+}
+.listItemPost .meta_listItemPost span {
+    display: flex;
+    align-items: center;
+    margin-right: 10px;
+    font-size: 13px;
+    color: #777;
+}
+.listItemPost .meta_listItemPost span.cat {
+    display: flex;
+    align-items: center;
+}
+.listItemPost .meta_listItemPost span.cat img{
+    margin-right: 5px;
+    width: 18px;
+}
+.listItemPost .meta_listItemPost span.cat a{
+    position: relative;
+    display: block;
+    font-size: 13px;
+    color: #777;
+    margin-right: 7px;
+    padding-right: 7px;
+}
+.listItemPost .meta_listItemPost span.cat a::before {
+    content: "|";
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1px;
+}
+.listItemPost .meta_listItemPost span.cat a:last-child{
+    margin-right: 0px;
+    padding-right: 0px;
+}
+.listItemPost .meta_listItemPost span.cat a:last-child::before{
+    content: "";
+}
+
+.listItemPost .meta_listItemPost span img {
+    margin-right: 5px;
+    width: 18px;
+}
+
+.boxItemSidebar {
+    margin-bottom: 20px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px #11182717;
+}
+.boxItemSidebar h3 {
+    position: relative;
+    width: 100%;
+    line-height: 1;
+    padding: 0 0 15px;
+    margin: 0 0 20px;
+    border-bottom: 2px solid #ebebeb;
+}
+.boxItemSidebar h3:after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 60px;
+    height: 3px;
+    background-color: #2f55d4;
+    margin: 0 0 -2.5px;
+}
+.category_list ul li {
+    border-bottom: 1px dashed #ededed;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+}
+.category_list ul li a {
+    display: flex;
+    align-items: center;
+    color: #3c4858;
+    font-size: 15px;
+}
+.category_list ul li a img {
+    margin-right: 5px;
+}
+
+.listSocial_Sidebar {
+}
+.listSocial_Sidebar ul {
+    display: flex;
+    gap: 10px;
+}
+.listSocial_Sidebar ul li {
+    display: flex;
+    gap: 10px;
+}
+.listSocial_Sidebar ul li a {
+}
+
+.formSearchPost form{
+	position: relative;
+}
+.formSearchPost button{
+	position: absolute;
+	top: 0;
+	right: 0;
+}
